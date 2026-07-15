@@ -285,12 +285,6 @@ def get_image_size(img):
     image.save(img_file, format="PNG")
     return img_file.tell()
 
-def size_png(img):
-    """
-    Mendapatkan ukuran PNG (dengan bias)
-    """
-    return get_image_size(img)
-
 def compute_metrics(original, compressed):
     """
     Menghitung metrik evaluasi: MSE, PSNR, SSIM, Compression Ratio
